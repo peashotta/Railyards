@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Railyards</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Railyards</h1>
+  <nav>
+    <a href="#play">Play</a>
+    <a href="#how">How to play</a>
+    <a href="#demo">Demo</a>
+    <a href="#screenshots">Screenshots</a>
+    <a href="#credits">Credits</a>
+  </nav>
+</header>
+
+<main>
+  <section id="play">
+    <div class="hud">
+      <span id="coalText">Coal: 0 / 8</span>
+      <button id="restartBtn">Restart</button>
+      <span id="levelText">Level 1</span>
+    </div>
+
+    <div class="board">
+      <canvas id="game"></canvas>
+
+      <div id="overlay">
+        <div id="menu">
+          <h2>Railyards</h2>
+          <p>Collect coal, grow your train, and don’t crash.</p>
+          <button id="startBtn">Start game</button>
+        </div>
+        <div id="levelDone" hidden>
+          <h2 id="levelDoneText">Level 1 completed</h2>
+          <button id="nextBtn">Play next level</button>
+          <button id="quitBtn1">Quit</button>
+        </div>
+        <div id="gameOver" hidden>
+          <h2>Game Over</h2>
+          <button id="retryBtn">Try again</button>
+          <button id="quitBtn2">Back to menu</button>
+        </div>
+        <div id="win" hidden>
+          <h2>You win!</h2>
+          <p>You cleared both yards.</p>
+          <button id="quitBtn3">Back to menu</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How to play</h2>
+    <p>You drive a coal train around a trainyard. Each piece of coal you pick up makes your train one car longer. Collect enough coal to finish the level. Finish level 1 and level 2 to win.</p>
+    <p>The game is over if your train hits the edge of the yard, a red and white barrier, or itself.</p>
+    <h3>Controls</h3>
+    <ul>
+      <li>Arrow keys or W, A, S, D: steer the train</li>
+      <li>Restart button: start the current level</li>
+    </ul>
+  </section>
+
+  <section id="demo">
+    <h2>Demo video</h2>
+    <video controls src="media/demo.mp4"></video>
+  </section>
+
+  <section id="screenshots">
+    <h2>Screenshots</h2>
+    <div class="shots">
+      <img src="media/screenshot1.png" alt="Main menu">
+      <img src="media/screenshot2.png" alt="Level 1">
+      <img src="media/screenshot3.png" alt="Level 2">
+    </div>
+  </section>
+
+  <section id="credits">
+    <h2>Credits</h2>
+    <h3>Team</h3>
+    <ul>
+      <li>Ben Willis</li>
+      <li>Jesse Bruns</li>
+    </ul>
+  </section>
+</main>
+
+<script src="game.js"></script>
+</body>
+</html>
